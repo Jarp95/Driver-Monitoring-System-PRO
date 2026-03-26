@@ -113,7 +113,7 @@ The system combines multiple techniques:
 Add a GIF or video showing the system in action:
 
 ```markdown
-![demo](path-to-your-gif.gif)
+![demo](https://drive.google.com/file/d/17H4Dx0jo-YZg3FVuPVc9A3Psg_nAPcT7/view?usp=sharing)
 ```
 
 ---
