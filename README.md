@@ -108,12 +108,10 @@ The system combines multiple techniques:
 
 ---
 
-## 📸 Demo (optional)
-
-Add a GIF or video showing the system in action:
+## 📸 Demo
 
 ```markdown
-![demo](https://drive.google.com/file/d/17H4Dx0jo-YZg3FVuPVc9A3Psg_nAPcT7/view?usp=sharing)
+[https://drive.google.com/file/d/17H4Dx0jo-YZg3FVuPVc9A3Psg_nAPcT7/view?usp=sharing]
 ```
 
 ---
