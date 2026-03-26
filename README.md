@@ -1,86 +1,138 @@
-🚗 Driver Monitoring System PRO
-Sistema avanzado de monitoreo del conductor en tiempo real utilizando visión artificial e inteligencia artificial. Detecta fatiga, distracción y uso de celular para mejorar la seguridad al conducir.
+# 🚗 Driver Monitoring System PRO (ADAS UI)
 
-🧠 Características
-👁️ Detección de somnolencia
-Análisis del EAR (Eye Aspect Ratio)
-Detección dinámica del cierre de ojos
-Sistema de calibración automática
-📱 Detección de uso de celular
-Basado en YOLOv8
-Filtrado por posición respecto al rostro
-🎯 Detección de distracción
-Seguimiento de la posición del rostro
-Evaluación del enfoque del conductor
-📊 Sistema de métricas
-Cálculo de nivel de atención en tiempo real
-Monitoreo continuo del comportamiento
-🖥️ Interfaz estilo ADAS
-Indicadores visuales de fatiga y distracción
-Estado del conductor en tiempo real
-Diseño tipo vehículo inteligente
-🛠️ Tecnologías utilizadas
-OpenCV
-MediaPipe
-YOLOv8
-Ultralytics
-Python
-⚙️ Instalación
-Clona este repositorio:
-git clone https://github.com/tu-usuario/driver-monitoring-system.git
+An advanced real-time driver monitoring system using computer vision and artificial intelligence. It detects fatigue, distraction, and phone usage to enhance driving safety.
+
+---
+
+## 🧠 Features
+
+- 👁️ Drowsiness detection  
+  - Eye Aspect Ratio (EAR) analysis  
+  - Dynamic eye closure detection  
+  - Automatic user calibration  
+
+- 📱 Phone usage detection  
+  - Powered by YOLOv8  
+  - Position filtering relative to the face  
+
+- 🎯 Distraction detection  
+  - Face position tracking  
+  - Driver focus evaluation  
+
+- 📊 Metrics system  
+  - Real-time attention level calculation  
+  - Continuous behavior monitoring  
+
+- 🖥️ ADAS-style interface  
+  - Visual indicators for fatigue and distraction  
+  - Real-time driver status  
+  - Smart vehicle-inspired UI  
+
+---
+
+## 🛠️ Technologies Used
+
+- OpenCV  
+- MediaPipe  
+- YOLOv8 (Ultralytics)  
+- Python  
+
+---
+
+## ⚙️ Installation
+
+1. Clone this repository:
+```bash
+git clone https://github.com/your-username/driver-monitoring-system.git
 cd driver-monitoring-system
-Instala las dependencias:
+```
+
+2. Install dependencies:
+```bash
 pip install opencv-python mediapipe ultralytics numpy
-Descarga el modelo YOLOv8 (si no se descarga automáticamente):
+```
+
+3. Download the YOLOv8 model (if not automatically downloaded):
+```bash
 yolo detect predict model=yolov8s.pt
-▶️ Uso
+```
 
-Ejecuta el sistema con:
+---
 
+## ▶️ Usage
+
+Run the system with:
+
+```bash
 python main.py
+```
 
-Presiona ESC para salir.
+Press `ESC` to exit.
 
-🧪 Funcionamiento
+---
 
-El sistema combina múltiples técnicas:
+## 🧪 How It Works
 
-Face Mesh (MediaPipe):
-Detecta puntos faciales
-Calcula el EAR para evaluar fatiga
-YOLOv8:
-Detecta objetos en tiempo real (celular)
-Lógica inteligente:
-Suavizado de datos (deque)
-Derivada del EAR (detección dinámica)
-Calibración automática del usuario
-📈 Métricas
-ATENTO 🟢 → Conducción normal
-ALERTA 🔴 → Posible somnolencia
-CELULAR 🔴 → Uso de teléfono detectado
-DISTRAIDO 🔵 → Mirada fuera del camino
-🚀 Posibles mejoras
-🔊 Alertas de sonido en tiempo real
-📱 Integración con app móvil
-☁️ Envío de datos a la nube
-🤖 Entrenamiento de modelo personalizado
-🚘 Integración con sistemas reales de vehículos
-📸 Demo (opcional)
+The system combines multiple techniques:
 
-Puedes añadir aquí un GIF o video del sistema funcionando 👇
+- **Face Mesh (MediaPipe):**
+  - Detects facial landmarks  
+  - Computes EAR to evaluate drowsiness  
 
-![demo](ruta-a-tu-gif.gif)
-👨‍💻 Autor
+- **YOLOv8:**
+  - Performs real-time object detection (phone)  
 
-Desarrollado por Jason Rodríguez
-Proyecto enfocado en visión artificial, robótica y sistemas inteligentes.
+- **Smart logic:**
+  - Data smoothing (deque)  
+  - EAR derivative (dynamic detection)  
+  - Automatic user calibration  
 
-⭐ Apóyame
+---
 
-Si te gusta este proyecto:
+## 📈 Status Indicators
 
-Dale ⭐ al repositorio
-Compártelo
-Sígueme para más proyectos de robótica 🤖
+- ATENTO 🟢 → Normal driving  
+- ALERTA 🔴 → Possible drowsiness  
+- CELULAR 🔴 → Phone usage detected  
+- DISTRAIDO 🔵 → Driver looking away  
 
-💡 Este proyecto es ideal para aplicaciones en seguridad vehicular, investigación y desarrollo de sistemas ADAS.
+---
+
+## 🚀 Future Improvements
+
+- Real-time sound alerts  
+- Mobile app integration  
+- Cloud data storage  
+- Custom model training  
+- Integration with real vehicle systems  
+
+---
+
+## 📸 Demo (optional)
+
+Add a GIF or video showing the system in action:
+
+```markdown
+![demo](path-to-your-gif.gif)
+```
+
+---
+
+## 👨‍💻 Author
+
+Developed by Jason Rodríguez  
+Focused on computer vision, robotics, and intelligent systems.
+
+---
+
+## ⭐ Support
+
+If you like this project:
+
+- Give it a ⭐ on GitHub  
+- Share it  
+- Follow me for more robotics projects 🤖  
+
+---
+
+💡 This project is ideal for applications in vehicle safety, research, and ADAS system development.
